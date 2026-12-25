@@ -1,1 +1,1 @@
-window.SEGUIDORES=2282;
+window.SEGUIDORES=2284;
